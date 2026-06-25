@@ -1,0 +1,13 @@
+streamlit>=1.32.0
+numpy
+pandas
+plotly
+scikit-learn
+umap-learn
+hdbscan
+shap
+torch
+openpyxl
+python-docx
+python-pptx
+kaleido
